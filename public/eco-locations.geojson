@@ -1,0 +1,30 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [11.5920, 48.1481] },
+      "properties": { "name": "Englischer Garten Recycling Hub", "category": "recycling", "district": "Maxvorstadt" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [11.5755, 48.1372] },
+      "properties": { "name": "Marienplatz Central EV Charger", "category": "ev-charging", "district": "Altstadt" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [11.5583, 48.1403] },
+      "properties": { "name": "Hauptbahnhof Bike Sharing Hub", "category": "bike", "district": "Ludwigsvorstadt" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [11.5414, 48.1311] },
+      "properties": { "name": "Theresienwiese Solar Powered Benches", "category": "solar", "district": "Schwanthalerhöhe" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [11.5882, 48.1256] },
+      "properties": { "name": "Isar River Clean-Up Station", "category": "recycling", "district": "Au-Haidhausen" }
+    }
+  ]
+}

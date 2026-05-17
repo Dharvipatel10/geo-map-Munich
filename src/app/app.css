@@ -1,0 +1,81 @@
+.app-container {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 380px;
+  background-color: #1e293b; /* Dark sleek modern color schema */
+  color: #f8fafc;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  z-index: 1000;
+  box-shadow: 4px 0 20px rgba(0,0,0,0.2);
+}
+
+.sidebar-header h2 { margin: 0; color: #38bdf8; font-size: 24px; font-weight: 700; }
+.subtitle { font-size: 12px; color: #94a3b8; margin: 4px 0 0 0; }
+
+.loading-bar {
+  background: #0288d1;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 4px;
+  margin-top: 10px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+hr { border: 0; border-top: 1px solid #334155; margin: 16px 0; }
+h3 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.05em; color: #94a3b8; margin: 0 0 12px 0; }
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.category-btn {
+  background: #334155;
+  border: 1px solid transparent;
+  border-left: 4px solid;
+  color: #e2e8f0;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: left;
+  transition: all 0.2s;
+}
+
+.category-btn:hover { background: #475569; }
+.category-btn.active { background: #475569; border-color: #38bdf8; }
+
+.stream-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+.count-badge { background: #38bdf8; color: #0f172a; padding: 2px 8px; border-radius: 12px; font-size: 11px; font-weight: bold; }
+
+.location-list { flex-grow: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; }
+.empty-state { font-size: 12px; color: #64748b; text-align: center; padding: 20px; }
+
+.location-card {
+  background: #334155;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.15s;
+}
+
+.location-card:hover { border-color: #38bdf8; background: #3e526b; transform: translateX(2px); }
+.location-card h4 { margin: 0 0 4px 0; font-size: 13px; color: #f8fafc; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.location-card p { margin: 0; font-size: 11px; color: #94a3b8; }
+
+.map-view { flex-grow: 1; height: 100%; background: #0f172a; }
